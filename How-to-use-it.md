@@ -1,4 +1,3 @@
-# Flashcards
 First, Anki and AnkiConnect should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#anki-connect-configuration). 
 
 ## How to write flashcards
