@@ -2,7 +2,7 @@ First, Anki and [AnkiConnect](https://ankiweb.net/shared/info/2055492159) should
 
 ## Write cards
 At the current time the hashtag is the way to define them. It can be customized in the settings, but the default one is `#card`.
-An example file can be found here. TODO
+Here there is an example file ([Preview](https://github.com/reuseman/flashcards-obsidian/blob/main/docs/demo.md) | [Markdown](https://raw.githubusercontent.com/reuseman/flashcards-obsidian/main/docs/demo.md)).
 
 ### #card hashtag
 To mark a line or a heading as the **front** of a card just write a **#card** tag after it. On a new line write the **back** of the card. And remember to space things out!
