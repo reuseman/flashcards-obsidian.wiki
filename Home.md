@@ -1,6 +1,6 @@
-First, Anki and AnkiConnect should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#anki-connect-configuration). 
+First, Anki and [AnkiConnect](https://ankiweb.net/shared/info/2055492159) should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#anki-connect-configuration). 
 
-## How to write flashcards
+## Write cards
 At the current time the hashtag is the way to define them. It can be customized in the settings, but the default one is `#card`.
 An example file can be found here. TODO
 
@@ -23,23 +23,96 @@ But this time without the heading.
 ```
 
 
-## How to generate cards on Anki?
+## Generate cards on Anki
 1. In Obsidian, open the file where you have the flashcards
-3. Then to insert/update/delete just run inside Obsidian the command `ctrl+p` and execute the command `Flashcards: generate for the current file`
+2. Then to insert/update/delete just run inside Obsidian the command `Ctrl+p` and execute the command `Flashcards: generate for the current file`
 
-### Insertion
-
-
+### Insert
+Write the cards and just run the command above. The insertion operation will add cards on Anki. While, in Obsidian it will add an ID to keep track of them.
 
 ### Update
 Just edit the card in Obsidian, and run the command above.
 
-### Deletion
+### Delete
+Delete the content of the card in Obsidian, but without deleting the ID. The plugin will take care of it. So for example
+```markdown
+## This is the front of the card to delete #card    
+This is the back of the card to delete.
+^1607361487244
+```
+This is what you should leave:
+```markdown
+^1607361487244
+```
 
 ## Features
 
+### Context-aware mode
+To make sense of notes, they should talk about a specific topic, so if you have two headings of level 1 (# heading), probably you should have two notes that talks about those topics. Moreover, the note itself is written with a tree-structure and then connected in a graph way. Based on this hypothesis, the context-aware mode creates the context in the **front** of the card. Where the context the outline of the headings in a tree structure. The demo shows is in action. This helps you out:
+- **during review**, because the front will be **unique** and this helps the memory in reaching for the correct answer. If the front is repeated for multiple cards, it's impossible to remember what's in the back, it's pure randomness.
+- **during writing**, because you can write following the same structure for different topics, and cards will always be **unique**. So you do not have to think too much about the writing itself.
+
+**Example:**
+```markdown
+# Computer Science
+
+## Languages #card
+Stuff
+
+### OOP #card
+Stuff
+
+#### C++ #card
+Stuff
+
+#### Java #card
+Answer
+
+### Functional
+Stuff
+```
+
+**Generated card for the Java heading**
+
+- With context-aware mode on 🟢
+```
+Front: Computer Science > Languages > OOP > Java
+Back: Answer
+```
+
+- With context-aware mode off 🔴
+```
+Front: Java
+Back: Answer
+```
+
 ### Deck
+To define in which deck in Anki the cards should go, write the name of the deck in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter). You can even specify sub decks by using two colons, `My Deck Name::Sub deck`
+
+```markdown
+---
+cards-deck: My Deck Name
+---
+
+## This is the front #card    
+This is the back of the card.
+```
 
 ### Tags
+To define the tags that should be used in Anki, there are two approaches.
+- Global tags: takes all the tags specified in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter) of Obsidian.
+- Local tags: takes the tag after the #card tag.
+
+```markdown
+---
+tags: global-tag1, global-tag2
+---
+
+## This is the front #card #my-local-tag
+This is the back of the card.
+```
 
 ### Images
+To add images just [embed](https://publish.obsidian.md/help/How+to/Embed+files) them normally. Be aware that an **attachment folder** must be specified in Obsidian.
+
+## Settings
