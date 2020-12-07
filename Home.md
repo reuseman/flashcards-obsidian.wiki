@@ -114,5 +114,3 @@ This is the back of the card.
 
 ### Images
 To add images just [embed](https://publish.obsidian.md/help/How+to/Embed+files) them normally. Be aware that an **attachment folder** must be specified in Obsidian.
-
-## Settings
