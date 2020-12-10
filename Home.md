@@ -31,7 +31,9 @@ But this time without the heading.
 Write the cards and just run the command above. The insertion operation will add cards on Anki. While, in Obsidian it will add an ID to keep track of them.
 
 ### Update
-Just edit the card in Obsidian, and run the command above.
+Just edit the card in Obsidian, and run the command above.   
+**NOTE: Make certain that when you want to update the BROWSE window of Anki is closed.** 
+Unfortunately, this is a bug that is not my under control, but it's a problem tied up with the Anki APIs I am using.
 
 ### Delete
 Delete the content of the card in Obsidian, but without deleting the ID. The plugin will take care of it. So for example
