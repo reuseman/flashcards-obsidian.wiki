@@ -21,7 +21,19 @@ Which means that two cards will be generated on Anki.
 This could be another question #card
 But this time without the heading.
 ```
+### Inline style with ::
+```markdown
+# This could be a title
 
+All of these works:
+My question::My answer
+My question:: My answer
+My question ::My Answer
+My question :: My answer
+
+You can even use it in lists:
+- My question:: My answer
+```
 
 ## Generate cards on Anki
 1. In Obsidian, open the file where you have the flashcards
