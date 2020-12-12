@@ -134,6 +134,13 @@ This is the back of the card.
 ### Images
 To add images just [embed](https://publish.obsidian.md/help/How+to/Embed+files) them normally. Be aware that an **attachment folder** must be specified in Obsidian.
 
+### Code highlight support
+This should be enabled in the settings. `Default: Off`
+
+### Source support
+This should be enabled in the settings. `Default: Off`    
+Note that whenever enabled, the previous cards created without the source support cannot be updated, unless you switch back. My suggestion is to stick with one mode.
+
 ## Customization
 To have coloured tags for the flashcards one, you can use this in `obsidian.css`. It's not added directly in the plugin, to do not mess with your styles 😊. 
 
