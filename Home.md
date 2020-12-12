@@ -35,6 +35,11 @@ You can even use it in lists:
 - My question:: My answer
 ```
 
+### Spaced with #card-spaced hashtag
+```markdown
+This could be a beautifull quote that you want to see once in a while #card-spaced
+```
+
 ## Generate cards on Anki
 1. In Obsidian, open the file where you have the flashcards
 2. Then to insert/update/delete just run inside Obsidian the command `Ctrl+p` and execute the command `Flashcards: generate for the current file`
