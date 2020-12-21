@@ -20,6 +20,11 @@ Which means that two cards will be generated on Anki.
 
 This could be another question #card
 But this time without the heading.
+
+## This is another way to define the front
+#card 
+This style is usefull to avoid the hashtags when referencing in Obsidian
+
 ```
 ### Inline style with ::
 ```markdown
