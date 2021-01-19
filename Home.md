@@ -111,7 +111,7 @@ Back: Answer
 ```
 
 ### Deck
-To define in which deck in Anki the cards should go, write the name of the deck in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter). You can even specify sub decks by using two colons, `My Deck Name::Sub deck`
+To define in which deck in Anki the cards should go, write the name of the deck in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter). You can even specify sub decks by using two colons, `My Deck Name::Sub deck`. If you want to change the deck after the cards have been generated, just change the deck name.
 
 ```markdown
 ---
@@ -124,7 +124,7 @@ This is the back of the card.
 
 ### Tags
 To define the tags that should be used in Anki, there are two approaches.
-- Global tags: takes all the tags specified in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter) of Obsidian.
+- Global tags: takes all the tags specified after any line that starts with `tags:`. To hide them in the preview, just put them in the [front matter](https://publish.obsidian.md/help/Advanced+topics/YAML+front+matter) of Obsidian.
 - Local tags: takes the tag after the #card tag.
 
 ```markdown
@@ -134,6 +134,15 @@ tags: global-tag1, global-tag2
 
 ## This is the front #card #my-local-tag
 This is the back of the card.
+```
+Global tags can even be defined in this manner: 
+```markdown
+tags: global-tag1, #global-tag2, [[global-tag3]]
+```
+
+or without the comma:
+```markdown
+tags: global-tag1 #global-tag2 [[global-tag3]]
 ```
 
 ### Images
