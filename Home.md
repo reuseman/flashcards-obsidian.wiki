@@ -155,6 +155,14 @@ This should be enabled in the settings. `Default: Off`
 This should be enabled in the settings. `Default: Off`    
 Note that whenever enabled, the previous cards created without the source support cannot be updated, unless you switch back. My suggestion is to stick with one mode.
 
+### LaTeX support
+Just write your latex code by using the Obsidian syntax:
+```md
+This is an example
+$3+4$
+$$50+2$$
+```
+
 ## Customization
 To have coloured tags for the flashcards one, you can use this in `obsidian.css`. It's not added directly in the plugin, to do not mess with your styles 😊. 
 
