@@ -1,3 +1,27 @@
+## Table of contents
+- [Requirements](#requirements)
+- [Write cards](#write-cards)
+  * [#card hashtag](#-card-hashtag)
+  * [Inline style with ::](#inline-style-with---)
+    + [Reverse](#reverse)
+  * [Spaced with #card-spaced hashtag](#spaced-with--card-spaced-hashtag)
+- [Generate cards on Anki](#generate-cards-on-anki)
+  * [Insert](#insert)
+  * [Update](#update)
+  * [Delete](#delete)
+- [Features](#features)
+  * [Context-aware mode](#context-aware-mode)
+  * [Deck](#deck)
+  * [Tags](#tags)
+  * [Images](#images)
+  * [Code highlight support](#code-highlight-support)
+  * [Source support](#source-support)
+  * [LaTeX support](#latex-support)
+- [Customization](#customization)
+
+<!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
+
+## Requirements
 First, Anki and [AnkiConnect](https://ankiweb.net/shared/info/2055492159) should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#anki-connect-configuration). 
 
 ## Write cards
@@ -38,6 +62,16 @@ My question :: My answer
 
 You can even use it in lists:
 - My question:: My answer
+```
+
+#### Reverse
+To create a reversed card with the inline style just use `:::`.
+```markdown
+All of these works:
+My question:::My answer
+My question::: My answer
+My question :::My Answer
+My question ::: My answer
 ```
 
 ### Spaced with #card-spaced hashtag
