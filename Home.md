@@ -180,7 +180,7 @@ tags: global-tag1 #global-tag2 [[global-tag3]]
 ```
 
 ### Images
-To add images just [embed](https://publish.obsidian.md/help/How+to/Embed+files) them normally. Be aware that an **attachment folder** must be specified in Obsidian.
+To add images, just [embed](https://publish.obsidian.md/help/How+to/Embed+files) them normally.
 
 ### Code highlight support
 This should be enabled in the settings. `Default: Off`
