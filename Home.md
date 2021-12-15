@@ -42,6 +42,9 @@ This line will not be part of it, because there is an empty line above.
 ### This is a normal and reversed card #card-reverse
 Which means that two cards will be generated on Anki.
 
+### Also revers #card/reverse
+But this time it uses Obsidian hierarchical tags.
+
 This could be another question #card
 But this time without the heading.
 
@@ -50,6 +53,7 @@ But this time without the heading.
 This style is usefull to avoid the hashtags when referencing in Obsidian
 
 ```
+
 ### Inline style with ::
 ```markdown
 # This could be a title
@@ -78,6 +82,8 @@ My question ::: My answer
 ```markdown
 This could be a beautifull quote that you want to see once in a while #card-spaced
 ```
+
+Optionally, you can consider the `#card/spaced` alternative to use obsidian hierarchical tags.
 
 ## Generate cards on Anki
 1. In Obsidian, open the file where you have the flashcards
