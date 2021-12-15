@@ -45,7 +45,7 @@ Which means that two cards will be generated on Anki.
 ### Also revers #card/reverse
 But this time it uses Obsidian hierarchical tags.
 
-This could be another question #card
+### This could be another question #card
 But this time without the heading.
 
 ## This is another way to define the front
