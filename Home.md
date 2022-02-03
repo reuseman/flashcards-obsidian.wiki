@@ -23,7 +23,7 @@
 <!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
 
 ## Requirements
-First, Anki and [AnkiConnect](https://ankiweb.net/shared/info/2055492159) should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#anki-connect-configuration). 
+First, Anki and [AnkiConnect](https://ankiweb.net/shared/info/2055492159) should be running and configured properly, as explained [here](https://github.com/reuseman/flashcards-obsidian/#how-to-install). 
 
 ## Write cards
 At the current time the hashtag is the way to define them. It can be customized in the settings, but the default one is `#card`.
