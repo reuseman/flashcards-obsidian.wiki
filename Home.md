@@ -17,6 +17,7 @@
   * [Code highlight support](#code-highlight-support)
   * [Source support](#source-support)
   * [LaTeX support](#latex-support)
+- [Troubleshooting](#troubleshooting)
 - [Customization](#customization)
 
 <!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
@@ -202,6 +203,22 @@ This is an example
 $3+4$
 $$50+2$$
 ```
+
+## Troubleshooting
+If you have some problem in the configuration step with Anki, open Anki annd `Tools -> Add-ons -> AnkiConnect -> Config`, paste the following:
+
+    {
+        "apiKey": null,
+        "apiLogPath": null,
+        "webBindAddress": "127.0.0.1",
+        "webBindPort": 8765,
+        "webCorsOrigin": "http://localhost",
+        "webCorsOriginList": [
+            "http://localhost",
+            "app://obsidian.md"
+        ]
+    }
+
 
 ## Customization
 To have coloured tags for the flashcards one, you can use this in `obsidian.css`. It's not added directly in the plugin, to do not mess with your styles 😊. 
