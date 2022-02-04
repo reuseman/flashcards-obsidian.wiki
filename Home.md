@@ -4,6 +4,7 @@
   * [#card hashtag](#-card-hashtag)
   * [Inline style with ::](#inline-style-with---)
     + [Reverse](#reverse)
+  * [Cloze](#cloze)
   * [Spaced with #card-spaced hashtag](#spaced-with--card-spaced-hashtag)
 - [Generate cards on Anki](#generate-cards-on-anki)
   * [Insert](#insert)
@@ -77,6 +78,12 @@ My question:::My answer
 My question::: My answer
 My question :::My Answer
 My question ::: My answer
+```
+
+### Cloze
+```
+This is a way to define a ==cloze== by using the Obsidian highlight syntax in order to avoid making notes dirty.
+The alternative is this type of {cloze} that is totally equal to {1:cloze}. With the number you can specify the order {2:later cloze}.
 ```
 
 ### Spaced with #card-spaced hashtag
