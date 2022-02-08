@@ -5,7 +5,7 @@
   * [Inline style with ::](#inline-style-with---)
     + [Reverse](#reverse)
   * [Cloze](#cloze)
-  * [Spaced with #card-spaced hashtag](#spaced-with--card-spaced-hashtag)
+  * [Spaced with #card-spaced hashtag](#spaced-with-card-spaced-hashtag)
 - [Generate cards on Anki](#generate-cards-on-anki)
   * [Insert](#insert)
   * [Update](#update)
