@@ -171,7 +171,7 @@ cards-deck: My Deck Name
 This is the back of the card.
 ```
 #### Folder-based deck name
-If you want to enable/disable this feature, go to the settings. It enables to automatically create cards into a deck that follows the hierarchical paths of where the note is.
+This should be enabled in the settings. `Default: On`. It enables to automatically create cards into a deck that follows the hierarchical paths of where the note is.
 For example, if you have a file in the path `food/italian/cavatelli.md`, then the cards will be generated in a deck named `food::italian`.
 
 ### Tags
