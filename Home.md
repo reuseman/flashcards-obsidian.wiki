@@ -13,7 +13,7 @@
 - [Features](#features)
   * [Context-aware mode](#context-aware-mode)
   * [Deck](#deck)
-    * [Folder-based deck name]()
+    * [Folder-based deck name](#folder-based-deck-name)
   * [Tags](#tags)
   * [Images](#images)
   * [Code highlight support](#code-highlight-support)
